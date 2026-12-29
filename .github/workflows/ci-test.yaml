@@ -21,7 +21,7 @@ jobs:
         uses: step-security/harden-runner@df199fb7be9f65074067a9eb93f12bb4c5547cf2 # v2.13.3
         with:
           egress-policy: block
-          disable-telemetry: true
+          disable-telemetry: false
           allowed-endpoints: >
             api.github.com:443
             auth.docker.io:443
@@ -33,7 +33,7 @@ jobs:
             security.debian.org:80
 
       - name: Checkout
-        uses: actions/checkout@ff7abcd0c3c05ccf6adc123a8cd1fd4fb30fb493
+        uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5.0.1
 
       - name: Run test scripts
         working-directory: ${{ github.workspace }}
