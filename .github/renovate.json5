@@ -47,8 +47,8 @@
     "automerge": true
   },
   "schedule": [
-    "after 8pm every weekday",
-    "before 10am every weekday",
+    "after 1pm every weekday",
+    "before 11am every weekday",
     "every weekend"
   ],
   "timezone": "America/Chicago",
